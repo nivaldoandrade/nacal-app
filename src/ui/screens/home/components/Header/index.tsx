@@ -1,4 +1,5 @@
 import { AppText } from '@/ui/components/AppText';
+import { PastDueNotice } from '@/ui/components/PastDueNotice';
 import { YearlyExpiryNotice } from '@/ui/components/YearlyExpiryNotice';
 import { CurrentGoal } from '@/ui/screens/home/components/CurrentGoal';
 import { styles } from '@/ui/screens/home/components/Header/styles';
@@ -30,6 +31,7 @@ export function Header({ onSummaryEndLayout }: IHeaderProps) {
       >
         <View style={[styles.content, { opacity: isLoading ? 0.4 : 1 }]}>
           <YearlyExpiryNotice />
+          <PastDueNotice />
           <WeekCalendar />
           <CurrentGoal />
         </View>
